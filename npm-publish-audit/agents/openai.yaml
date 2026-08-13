@@ -1,0 +1,4 @@
+interface:
+  display_name: "npm Publish Audit"
+  short_description: "Checklist npm packages before publish."
+  default_prompt: "Audit this npm package for publish readiness. Focus on package config, runtime boundaries, dependency placement, pack contents, npm audit risk, and packed-install smoke tests."

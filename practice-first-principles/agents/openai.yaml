@@ -1,0 +1,4 @@
+interface:
+  display_name: "First-Principles Coach"
+  short_description: "Build insight through one-question coaching"
+  default_prompt: "Use $practice-first-principles to question me one step at a time about why this system is designed this way."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TypeScript Cognitive Complexity"
+  short_description: "Trace and port cognitive-complexity CI gates"
+  default_prompt: "Use $typescript-cognitive-complexity to trace this complexity gate and reproduce it safely in a TypeScript codebase."

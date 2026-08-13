@@ -1,0 +1,6 @@
+interface:
+  display_name: "System-First Engineering"
+  short_description: "Model, implement, and verify non-trivial software changes."
+  default_prompt: "Use $system-first-engineering to model, implement, and verify this non-trivial repository change."
+policy:
+  allow_implicit_invocation: true

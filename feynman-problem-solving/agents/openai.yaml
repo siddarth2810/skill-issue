@@ -1,0 +1,6 @@
+interface:
+  display_name: "Feynman Problem-Solving"
+  short_description: "Model, predict, test, and learn from difficult problems."
+  default_prompt: "Use $feynman-problem-solving to reason through this problem with a concrete model, predictions, and discriminating tests."
+policy:
+  allow_implicit_invocation: true
